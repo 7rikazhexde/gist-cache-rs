@@ -30,7 +30,7 @@ repos:
 
   # TOML formatting
   - repo: https://github.com/macisamuele/language-formatters-pre-commit-hooks
-    rev: v2.16.0
+    rev: v2.17.0
     hooks:
       - id: pretty-format-toml
         args: [--autofix]
@@ -52,7 +52,7 @@ repos:
   # Shell script linting
   # https://github.com/shellcheck-py/shellcheck-py?tab=readme-ov-file#usage
   - repo: https://github.com/shellcheck-py/shellcheck-py
-    rev: v0.11.0.1-1
+    rev: v0.12.0.1
     hooks:
       - id: shellcheck
         exclude: ^tests/fixtures/
